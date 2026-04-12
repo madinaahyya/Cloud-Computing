@@ -1,0 +1,92 @@
+name,datetime,tempmax,tempmin,temp,humidity,precip,windspeed,winddir,conditions,description,icon,sunrise,sunset,month,day
+Surabaya,2026-01-05,87.8,75.2,80.5,93.3,0.181,11.4,294.8,"Rain, Partially cloudy",Becoming cloudy in the afternoon with afternoon rain.,rain,2026-01-05T05:18:34,2026-01-05T17:50:09,January,Monday
+Surabaya,2026-01-06,93.2,78.8,84.4,81.8,0.004,12.8,307.675,"Rain, Partially cloudy",Partly cloudy throughout the day with late afternoon rain.,rain,2026-01-06T05:19:05,2026-01-06T17:50:31,January,Tuesday
+Surabaya,2026-01-07,89.6,76.9,84.2,80.5,0.032,10.3,230.675,"Rain, Partially cloudy",Partly cloudy throughout the day with rain.,rain,2026-01-07T05:19:36,2026-01-07T17:50:52,January,Wednesday
+Surabaya,2026-01-08,87.8,75.2,80.8,90.1,0.312,10.3,289.5,"Rain, Partially cloudy",Becoming cloudy in the afternoon with rain.,rain,2026-01-08T05:20:06,2026-01-08T17:51:13,January,Thursday
+Surabaya,2026-01-09,87.8,75.1,78.5,93.3,0.124,13.9,269.2,"Rain, Partially cloudy",Partly cloudy throughout the day with a chance of rain throughout the day.,rain,2026-01-09T05:20:36,2026-01-09T17:51:33,January,Friday
+Surabaya,2026-01-10,87.8,75.2,79.0,94.7,0.875,16.1,269.9,"Rain, Partially cloudy",Partly cloudy throughout the day with a chance of rain throughout the day.,rain,2026-01-10T05:21:06,2026-01-10T17:51:52,January,Saturday
+Surabaya,2026-01-11,87.8,75.2,79.9,93.7,0.294,19.7,285.0,"Rain, Partially cloudy",Partly cloudy throughout the day with rain.,rain,2026-01-11T05:21:36,2026-01-11T17:52:10,January,Sunday
+Surabaya,2026-01-12,86.0,75.2,78.7,96.8,0.36,19.7,281.2,"Rain, Partially cloudy",Partly cloudy throughout the day with a chance of rain throughout the day.,rain,2026-01-12T05:22:05,2026-01-12T17:52:28,January,Monday
+Surabaya,2026-01-13,91.4,75.2,81.1,90.9,0.241,19.7,280.8,"Rain, Partially cloudy",Partly cloudy throughout the day with a chance of rain throughout the day.,rain,2026-01-13T05:22:34,2026-01-13T17:52:45,January,Tuesday
+Surabaya,2026-01-14,86.0,75.2,79.5,94.8,0.348,21.9,274.3,"Rain, Partially cloudy",Partly cloudy throughout the day with a chance of rain throughout the day.,rain,2026-01-14T05:23:03,2026-01-14T17:53:00,January,Wednesday
+Surabaya,2026-01-15,86.0,75.2,78.1,96.4,0.749,18.3,270.1,"Rain, Partially cloudy",Partly cloudy throughout the day with a chance of rain throughout the day.,rain,2026-01-15T05:23:31,2026-01-15T17:53:15,January,Thursday
+Surabaya,2026-01-16,87.8,75.2,81.6,91.7,0.099,19.7,277.4,"Rain, Partially cloudy",Partly cloudy throughout the day with a chance of rain throughout the day.,rain,2026-01-16T05:23:59,2026-01-16T17:53:29,January,Friday
+Surabaya,2026-01-17,89.6,77.0,82.0,91.4,0.336,17.2,279.4,"Rain, Partially cloudy",Partly cloudy throughout the day with a chance of rain throughout the day.,rain,2026-01-17T05:24:26,2026-01-17T17:53:43,January,Saturday
+Surabaya,2026-01-18,86.0,77.0,80.0,95.4,0.981,16.1,268.6,"Rain, Partially cloudy",Partly cloudy throughout the day with a chance of rain throughout the day.,rain,2026-01-18T05:24:53,2026-01-18T17:53:55,January,Sunday
+Surabaya,2026-01-19,91.4,75.2,80.8,92.0,0.205,16.1,274.6,"Rain, Partially cloudy",Partly cloudy throughout the day with rain.,rain,2026-01-19T05:25:19,2026-01-19T17:54:06,January,Monday
+Surabaya,2026-01-20,89.6,77.0,81.2,92.4,0.191,17.2,273.5,"Rain, Partially cloudy",Partly cloudy throughout the day with a chance of rain throughout the day.,rain,2026-01-20T05:25:45,2026-01-20T17:54:16,January,Tuesday
+Surabaya,2026-01-21,87.8,76.9,80.7,93.6,0.212,20.8,274.9,"Rain, Partially cloudy",Partly cloudy throughout the day with a chance of rain throughout the day.,rain,2026-01-21T05:26:10,2026-01-21T17:54:26,January,Wednesday
+Surabaya,2026-01-22,86.0,77.0,79.2,97.1,0.587,20.8,277.9,"Rain, Partially cloudy",Partly cloudy throughout the day with a chance of rain throughout the day.,rain,2026-01-22T05:26:35,2026-01-22T17:54:34,January,Thursday
+Surabaya,2026-01-23,86.0,75.2,79.0,94.7,0.194,20.8,273.2,"Rain, Partially cloudy",Partly cloudy throughout the day with a chance of rain throughout the day.,rain,2026-01-23T05:26:59,2026-01-23T17:54:42,January,Friday
+Surabaya,2026-01-24,89.6,75.2,82.3,86.0,0.02,21.9,282.6,"Rain, Partially cloudy",Partly cloudy throughout the day with rain in the morning and afternoon.,rain,2026-01-24T05:27:22,2026-01-24T17:54:48,January,Saturday
+Surabaya,2026-01-25,89.6,77.0,82.3,87.2,0.032,17.2,270.7,"Rain, Partially cloudy",Partly cloudy throughout the day with rain in the morning and afternoon.,rain,2026-01-25T05:27:45,2026-01-25T17:54:54,January,Sunday
+Surabaya,2026-01-26,89.6,77.0,81.8,89.0,0.048,19.7,270.4,"Rain, Partially cloudy",Partly cloudy throughout the day with rain in the morning and afternoon.,rain,2026-01-26T05:28:08,2026-01-26T17:54:59,January,Monday
+Surabaya,2026-01-27,84.07499999999999,75.2,77.8,98.1,0.076,17.2,273.2,"Rain, Partially cloudy",Partly cloudy throughout the day with rain.,rain,2026-01-27T05:28:29,2026-01-27T17:55:02,January,Tuesday
+Surabaya,2026-01-28,89.6,75.2,80.0,92.7,0.148,18.3,261.8,"Rain, Partially cloudy",Partly cloudy throughout the day with a chance of rain throughout the day.,rain,2026-01-28T05:28:50,2026-01-28T17:55:05,January,Wednesday
+Surabaya,2026-01-29,89.6,75.2,82.7,84.7,0.012,18.3,283.1,"Rain, Partially cloudy",Partly cloudy throughout the day with rain in the morning and afternoon.,rain,2026-01-29T05:29:11,2026-01-29T17:55:07,January,Thursday
+Surabaya,2026-01-30,91.4,75.2,81.9,89.9,0.22,16.1,271.0,"Rain, Partially cloudy",Partly cloudy throughout the day with rain.,rain,2026-01-30T05:29:30,2026-01-30T17:55:07,January,Friday
+Surabaya,2026-01-31,91.4,75.2,82.3,86.9,0.15,15.0,274.6,"Rain, Partially cloudy",Partly cloudy throughout the day with rain.,rain,2026-01-31T05:29:49,2026-01-31T17:55:07,January,Saturday
+Surabaya,2026-02-01,89.6,77.0,80.4,93.4,0.197,15.0,262.8,"Rain, Partially cloudy",Partly cloudy throughout the day with rain.,rain,2026-02-01T05:30:08,2026-02-01T17:55:06,February,Sunday
+Surabaya,2026-02-02,91.4,75.2,80.7,90.0,0.241,15.0,259.3,"Rain, Partially cloudy",Partly cloudy throughout the day with rain.,rain,2026-02-02T05:30:25,2026-02-02T17:55:04,February,Monday
+Surabaya,2026-02-03,89.7,75.2,79.9,92.5,0.308,16.1,257.5,"Rain, Partially cloudy",Partly cloudy throughout the day with rain.,rain,2026-02-03T05:30:42,2026-02-03T17:55:01,February,Tuesday
+Surabaya,2026-02-04,89.6,75.2,79.3,93.6,0.496,13.9,264.8,"Rain, Partially cloudy",Becoming cloudy in the afternoon with rain.,rain,2026-02-04T05:30:59,2026-02-04T17:54:57,February,Wednesday
+Surabaya,2026-02-05,89.6,75.2,80.8,92.3,0.076,19.7,279.1,"Rain, Partially cloudy",Partly cloudy throughout the day with a chance of rain throughout the day.,rain,2026-02-05T05:31:14,2026-02-05T17:54:52,February,Thursday
+Surabaya,2026-02-06,91.4,77.0,82.3,90.9,0.249,18.3,273.5,"Rain, Partially cloudy",Partly cloudy throughout the day with rain.,rain,2026-02-06T05:31:29,2026-02-06T17:54:46,February,Friday
+Surabaya,2026-02-07,87.8,77.0,81.4,92.7,0.338,18.3,272.7,"Rain, Partially cloudy",Partly cloudy throughout the day with a chance of rain throughout the day.,rain,2026-02-07T05:31:43,2026-02-07T17:54:39,February,Saturday
+Surabaya,2026-02-08,87.8,75.2,79.4,95.7,0.167,17.2,264.0,"Rain, Partially cloudy",Partly cloudy throughout the day with a chance of rain throughout the day.,rain,2026-02-08T05:31:57,2026-02-08T17:54:31,February,Sunday
+Surabaya,2026-02-09,86.0,77.0,80.8,88.8,0.71,16.1,272.0,"Rain, Partially cloudy",Partly cloudy throughout the day with a chance of rain throughout the day.,rain,2026-02-09T05:32:10,2026-02-09T17:54:23,February,Monday
+Surabaya,2026-02-10,93.2,78.8,82.3,79.6,0.403,15.0,265.4,"Rain, Partially cloudy",Partly cloudy throughout the day with rain.,rain,2026-02-10T05:32:22,2026-02-10T17:54:13,February,Tuesday
+Surabaya,2026-02-11,93.2,77.0,81.4,85.1,0.281,17.2,261.0,"Rain, Partially cloudy",Partly cloudy throughout the day with rain.,rain,2026-02-11T05:32:33,2026-02-11T17:54:03,February,Wednesday
+Surabaya,2026-02-12,93.2,77.0,83.1,80.2,0.528,15.0,267.2,"Rain, Partially cloudy",Partly cloudy throughout the day with a chance of rain throughout the day.,rain,2026-02-12T05:32:44,2026-02-12T17:53:51,February,Thursday
+Surabaya,2026-02-13,89.6,77.0,82.1,81.3,0.446,18.3,274.2,"Rain, Partially cloudy",Partly cloudy throughout the day with a chance of rain throughout the day.,rain,2026-02-13T05:32:54,2026-02-13T17:53:39,February,Friday
+Surabaya,2026-02-14,89.6,77.0,81.0,83.7,0.4,11.4,280.8,"Rain, Partially cloudy",Partly cloudy throughout the day with rain.,rain,2026-02-14T05:33:03,2026-02-14T17:53:26,February,Saturday
+Surabaya,2026-02-15,93.2,77.0,83.9,78.8,0.199,15.0,277.6,"Rain, Partially cloudy",Partly cloudy throughout the day with a chance of rain throughout the day.,rain,2026-02-15T05:33:12,2026-02-15T17:53:12,February,Sunday
+Surabaya,2026-02-16,93.2,77.0,83.8,79.7,0.781,12.8,281.7,"Rain, Partially cloudy",Partly cloudy throughout the day with a chance of rain throughout the day.,rain,2026-02-16T05:33:20,2026-02-16T17:52:58,February,Monday
+Surabaya,2026-02-17,91.4,78.8,83.9,79.9,0.924,17.2,271.4,"Rain, Partially cloudy",Partly cloudy throughout the day with a chance of rain throughout the day.,rain,2026-02-17T05:33:27,2026-02-17T17:52:42,February,Tuesday
+Surabaya,2026-02-18,91.4,77.0,82.4,82.1,0.69,16.1,271.4,"Rain, Partially cloudy",Partly cloudy throughout the day with a chance of rain throughout the day.,rain,2026-02-18T05:33:34,2026-02-18T17:52:26,February,Wednesday
+Surabaya,2026-02-19,91.4,77.0,82.0,83.2,0.397,12.8,270.4,"Rain, Partially cloudy",Partly cloudy throughout the day with rain.,rain,2026-02-19T05:33:40,2026-02-19T17:52:09,February,Thursday
+Surabaya,2026-02-20,93.2,78.7,83.9,76.6,0.115,18.3,273.8,"Rain, Partially cloudy",Partly cloudy throughout the day with rain.,rain,2026-02-20T05:33:46,2026-02-20T17:51:52,February,Friday
+Surabaya,2026-02-21,91.4,78.8,83.9,74.9,0.523,17.2,276.1,"Rain, Partially cloudy",Partly cloudy throughout the day with rain.,rain,2026-02-21T05:33:51,2026-02-21T17:51:33,February,Saturday
+Surabaya,2026-02-22,89.6,78.8,81.4,84.3,0.497,15.0,261.5,"Rain, Partially cloudy",Partly cloudy throughout the day with rain.,rain,2026-02-22T05:33:55,2026-02-22T17:51:14,February,Sunday
+Surabaya,2026-02-23,91.4,78.8,82.6,80.0,0.468,12.8,259.8,"Rain, Partially cloudy",Partly cloudy throughout the day with a chance of rain throughout the day.,rain,2026-02-23T05:33:59,2026-02-23T17:50:54,February,Monday
+Surabaya,2026-02-24,91.4,78.8,82.0,83.6,0.22,10.3,230.675,"Rain, Partially cloudy",Partly cloudy throughout the day with a chance of rain throughout the day.,rain,2026-02-24T05:34:02,2026-02-24T17:50:34,February,Tuesday
+Surabaya,2026-02-25,93.2,77.0,83.8,75.1,0.33,13.9,280.5,"Rain, Partially cloudy",Partly cloudy throughout the day with a chance of rain throughout the day.,rain,2026-02-25T05:34:05,2026-02-25T17:50:13,February,Wednesday
+Surabaya,2026-02-26,91.4,77.0,81.9,77.9,0.0,26.55,288.2,Partially cloudy,Partly cloudy throughout the day.,wind,2026-02-26T05:34:07,2026-02-26T17:49:51,February,Thursday
+Surabaya,2026-02-27,95.0,77.0,83.2,76.4,0.382,17.2,272.3,Rain,Clear conditions throughout the day with rain.,rain,2026-02-27T05:34:08,2026-02-27T17:49:29,February,Friday
+Surabaya,2026-02-28,93.2,77.0,83.4,77.9,0.051,18.3,263.3,Rain,Clear conditions throughout the day with rain.,rain,2026-02-28T05:34:09,2026-02-28T17:49:06,February,Saturday
+Surabaya,2026-03-01,95.0,77.0,85.7,73.3,0.501,12.8,269.8,Rain,Clear conditions throughout the day with a chance of rain throughout the day.,rain,2026-03-01T05:34:10,2026-03-01T17:48:43,March,Sunday
+Surabaya,2026-03-02,95.0,75.2,82.7,82.0,0.569,19.7,261.2,Rain,Clear conditions throughout the day with rain.,rain,2026-03-02T05:34:10,2026-03-02T17:48:19,March,Monday
+Surabaya,2026-03-03,93.2,77.0,81.7,84.5,0.577,15.0,274.2,"Rain, Partially cloudy",Partly cloudy throughout the day with a chance of rain throughout the day.,rain,2026-03-03T05:34:10,2026-03-03T17:47:54,March,Tuesday
+Surabaya,2026-03-04,93.2,77.0,83.2,80.2,0.316,21.9,283.9,"Rain, Partially cloudy",Partly cloudy throughout the day with a chance of rain throughout the day.,rain,2026-03-04T05:34:09,2026-03-04T17:47:29,March,Wednesday
+Surabaya,2026-03-05,91.4,76.9,81.8,80.8,0.232,21.9,277.7,"Rain, Partially cloudy",Partly cloudy throughout the day with rain.,rain,2026-03-05T05:34:08,2026-03-05T17:47:04,March,Thursday
+Surabaya,2026-03-06,89.6,78.8,83.3,78.7,0.088,23.0,283.4,Rain,Clear conditions throughout the day with rain.,rain,2026-03-06T05:34:06,2026-03-06T17:46:38,March,Friday
+Surabaya,2026-03-07,91.4,77.0,83.5,76.9,0.355,19.7,278.5,"Rain, Partially cloudy",Partly cloudy throughout the day with a chance of rain throughout the day.,rain,2026-03-07T05:34:04,2026-03-07T17:46:12,March,Saturday
+Surabaya,2026-03-08,91.4,75.2,80.1,82.5,1.013,16.1,266.1,Rain,Clear conditions throughout the day with a chance of rain throughout the day.,rain,2026-03-08T05:34:01,2026-03-08T17:45:45,March,Sunday
+Surabaya,2026-03-09,91.4,75.2,82.7,79.7,0.064,11.4,240.1,Rain,Clear conditions throughout the day with rain.,rain,2026-03-09T05:33:58,2026-03-09T17:45:18,March,Monday
+Surabaya,2026-03-10,93.2,75.2,82.6,82.0,0.178,9.2,230.675,Rain,Clear conditions throughout the day with rain.,rain,2026-03-10T05:33:55,2026-03-10T17:44:51,March,Tuesday
+Surabaya,2026-03-11,96.8,78.8,85.7,70.4,0.067,13.9,294.9,Rain,Clear conditions throughout the day with afternoon rain.,rain,2026-03-11T05:33:52,2026-03-11T17:44:23,March,Wednesday
+Surabaya,2026-03-12,96.8,77.0,84.6,73.2,0.016,9.2,250.4,Rain,Clear conditions throughout the day with rain in the morning and afternoon.,rain,2026-03-12T05:33:48,2026-03-12T17:43:55,March,Thursday
+Surabaya,2026-03-13,93.2,75.1,82.3,82.3,0.052,11.4,307.675,Rain,Clear conditions throughout the day with rain.,rain,2026-03-13T05:33:44,2026-03-13T17:43:27,March,Friday
+Surabaya,2026-03-14,96.8,77.0,84.6,78.0,0.103,15.0,287.5,Rain,Clear conditions throughout the day with rain.,rain,2026-03-14T05:33:40,2026-03-14T17:42:58,March,Saturday
+Surabaya,2026-03-15,89.6,75.2,80.0,90.5,0.203,17.2,243.6,Rain,Clear conditions throughout the day with rain.,rain,2026-03-15T05:33:35,2026-03-15T17:42:29,March,Sunday
+Surabaya,2026-03-16,89.6,75.2,80.5,86.6,0.296,13.9,279.1,Rain,Clear conditions throughout the day with rain.,rain,2026-03-16T05:33:30,2026-03-16T17:42:00,March,Monday
+Surabaya,2026-03-17,89.6,75.2,81.9,86.6,0.26,15.0,230.675,Rain,Clear conditions throughout the day with rain.,rain,2026-03-17T05:33:25,2026-03-17T17:41:31,March,Tuesday
+Surabaya,2026-03-18,93.2,77.0,83.7,81.2,0.13,12.8,230.675,Rain,Clear conditions throughout the day with rain in the morning and afternoon.,rain,2026-03-18T05:33:20,2026-03-18T17:41:01,March,Wednesday
+Surabaya,2026-03-19,95.0,78.8,84.3,81.1,0.478,9.2,284.8,Rain,Clear conditions throughout the day with a chance of rain throughout the day.,rain,2026-03-19T05:33:14,2026-03-19T17:40:32,March,Thursday
+Surabaya,2026-03-20,91.4,76.9,83.5,82.6,0.591,16.1,230.675,Rain,Clear conditions throughout the day with rain.,rain,2026-03-20T05:33:09,2026-03-20T17:40:02,March,Friday
+Surabaya,2026-03-21,93.2,77.0,82.6,86.1,0.56,9.2,230.675,Rain,Clear conditions throughout the day with a chance of rain throughout the day.,rain,2026-03-21T05:33:03,2026-03-21T17:39:32,March,Saturday
+Surabaya,2026-03-22,91.4,77.0,81.7,88.2,0.52,9.2,230.675,"Rain, Partially cloudy",Partly cloudy throughout the day with a chance of rain throughout the day.,rain,2026-03-22T05:32:57,2026-03-22T17:39:02,March,Sunday
+Surabaya,2026-03-23,95.0,77.0,83.6,85.3,0.091,9.2,230.675,Rain,Clear conditions throughout the day with rain.,rain,2026-03-23T05:32:51,2026-03-23T17:38:32,March,Monday
+Surabaya,2026-03-24,93.2,77.0,84.0,81.3,0.309,16.1,271.6,Rain,Clear conditions throughout the day with a chance of rain throughout the day.,rain,2026-03-24T05:32:45,2026-03-24T17:38:02,March,Tuesday
+Surabaya,2026-03-25,95.0,78.8,85.3,74.3,0.295,15.0,281.3,Rain,Clear conditions throughout the day with a chance of rain throughout the day.,rain,2026-03-25T05:32:39,2026-03-25T17:37:32,March,Wednesday
+Surabaya,2026-03-26,95.0,78.8,83.8,77.1,0.545,15.0,275.4,Rain,Clear conditions throughout the day with a chance of rain throughout the day.,rain,2026-03-26T05:32:33,2026-03-26T17:37:02,March,Thursday
+Surabaya,2026-03-27,93.1,78.7,84.4,80.4,0.273,11.4,307.675,"Rain, Partially cloudy",Partly cloudy throughout the day with a chance of rain throughout the day.,rain,2026-03-27T05:32:27,2026-03-27T17:36:32,March,Friday
+Surabaya,2026-03-28,89.5,76.9,81.3,92.9,0.628,13.9,230.675,"Rain, Partially cloudy",Partly cloudy throughout the day with a chance of rain throughout the day.,rain,2026-03-28T05:32:21,2026-03-28T17:36:02,March,Saturday
+Surabaya,2026-03-29,91.3,76.9,83.0,86.3,0.111,12.8,230.675,"Rain, Partially cloudy",Partly cloudy throughout the day with rain.,rain,2026-03-29T05:32:15,2026-03-29T17:35:32,March,Sunday
+Surabaya,2026-03-30,89.5,76.9,82.1,89.2,0.222,11.4,230.675,"Rain, Partially cloudy",Partly cloudy throughout the day with a chance of rain throughout the day.,rain,2026-03-30T05:32:08,2026-03-30T17:35:03,March,Monday
+Surabaya,2026-03-31,91.3,76.9,84.0,80.9,0.495,9.2,230.675,"Rain, Partially cloudy",Partly cloudy throughout the day with a chance of rain throughout the day.,rain,2026-03-31T05:32:02,2026-03-31T17:34:33,March,Tuesday
+Surabaya,2026-04-01,89.5,75.1,83.6,85.1,0.036,13.9,230.675,"Rain, Partially cloudy",Partly cloudy throughout the day with rain.,rain,2026-04-01T05:31:56,2026-04-01T17:34:03,April,Wednesday
+Surabaya,2026-04-02,94.9,75.8,84.5,83.0,0.266,11.4,230.675,"Rain, Partially cloudy",Partly cloudy throughout the day with a chance of rain throughout the day.,rain,2026-04-02T05:31:50,2026-04-02T17:33:34,April,Thursday
+Surabaya,2026-04-03,87.7,78.7,83.6,85.6,0.1,15.0,230.675,"Rain, Partially cloudy",Partly cloudy throughout the day with a chance of rain throughout the day.,rain,2026-04-03T05:31:44,2026-04-03T17:33:05,April,Friday
+Surabaya,2026-04-04,89.5,78.7,83.7,87.1,0.052,11.4,230.675,"Rain, Partially cloudy",Partly cloudy throughout the day with a chance of rain throughout the day.,rain,2026-04-04T05:31:39,2026-04-04T17:32:36,April,Saturday
+Surabaya,2026-04-05,89.5,75.1,83.4,82.8,0.032,12.8,230.675,"Rain, Partially cloudy",Partly cloudy throughout the day with storms possible.,rain,2026-04-05T05:31:33,2026-04-05T17:32:07,April,Sunday
